@@ -1,85 +1,42 @@
 # Anshid Aboobacker
 
-**PhD Mathematician → AI/ML Engineer**
+**AI/ML Engineer. Teacher at heart.**
 
-I build end-to-end machine learning systems grounded in rigorous mathematical thinking.  
-Thesis submitted (Topological Dynamics & Ergodic Theory, BITS Pilani). Actively transitioning to ML/AI Engineering.
+I build AI products with a mathematician's habits: check the maths, test the claim, explain it plainly. Assistant Professor at Newton School of Technology, with a PhD in Mathematics from BITS Pilani.
 
-🌐 [Portfolio](https://anshid.github.io/) &nbsp;|&nbsp; 💼 [LinkedIn](https://linkedin.com/in/anshidaboobacker/) &nbsp;|&nbsp; ✉️ [Email](mailto:anshidaboobackerk@gmail.com)
+[Portfolio](https://anshid.github.io/) · [LinkedIn](https://www.linkedin.com/in/anshidaboobacker/) · [Writing](https://theinvisiblecurriculum.substack.com) · [Email](mailto:anshidaboobackerk@gmail.com)
 
----
-
-## Currently Working On
-
-- Completing the **ISL Translator** — real-time speech-to-sign-language (FastAPI, Whisper, WebSockets, React)
-- Deepening MLOps skills: model monitoring, CI/CD pipelines, containerisation
-- Applying for ML/AI Engineering roles
-
----
-
-## Featured Projects
+## Selected work
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Multi-Agent Math Content Bot** *(private)* | Dual-LLM generator-critic pipeline (Llama 3.3 70B + DeepSeek-R1) with HITL Telegram review and automated 3×/day GitHub Actions scheduling | Python, Groq API, Telegram Bot API, GitHub Actions |
-| [**Placement Prediction System**](https://github.com/anshid/placement-predictor-ml) | End-to-end MLOps pipeline: ingestion → training → serialisation → REST API → production deployment | Python, Scikit-learn, Flask, Joblib, Gunicorn, Render |
-| [**AI Book Scanner Automation**](https://github.com/anshid/ai-book-scanner-automation) | Automated pipeline: Telegram photo → Gemini Vision → structured JSON → Google Sheets | Make.com, Gemini Vision API, Telegram Bot API |
-| [**ML Projects Collection**](https://github.com/anshid/ml-projects) | Regression, classification, clustering, CNNs — Seoul Bikes, MAGIC Telescope, MNIST, Seeds | PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy |
+| [FI Simulator](https://anshid.github.io/projects/fi-product/) (beta, [live](https://fi-product-ecru.vercel.app/)) | 10,000 simulated futures to show how likely a financial-independence plan is to hold | Next.js, TypeScript, Monte Carlo |
+| [Private Task & Link Inbox](https://anshid.github.io/projects/todolist/) | Task and saved-link app that AI agents read and write over MCP | React, Cloudflare Workers, Firestore |
+| [AI Book Scanner](https://anshid.github.io/projects/ai-book-scanner/) | A photo of a book becomes a row in a Google Sheet | Gemini Vision, Make.com |
+| [Noether Math](https://anshid.github.io/projects/noether/) (closed) | Checks every derivation step, with a Socratic AI tutor | React, Go, SymPy, Vertex AI |
+| [Teachling](https://anshid.github.io/projects/teachling/) (closed) | Learn by teaching an AI student | React, Node.js, Vertex AI |
 
----
+## Open source
 
-## Tech Stack
+- [isl-translator](https://github.com/anshid/isl-translator): speech to transcript to Indian Sign Language signs (early stage)
+- [quantum-noise-lab](https://github.com/anshid/quantum-noise-lab): noise mitigation and ML fidelity prediction against a physics baseline
+- [placement-predictor-ml](https://github.com/anshid/placement-predictor-ml): placement prediction served as a web app and REST API
+- [MathMeetsML](https://github.com/anshid/MathMeetsML): workshop notebooks linking a BSc Mathematics syllabus to ML
+- [ml-projects](https://github.com/anshid/ml-projects): regression, classification and clustering exercises
 
-**ML/DL**  
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white)
+## Research
 
-**Backend & APIs**  
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+Topological dynamics and ergodic theory ([details](https://anshid.github.io/research/)):
 
-**CI/CD & Deployment**  
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
-![Render](https://img.shields.io/badge/-Render-46E3B7?logo=render&logoColor=white)
-
-**Tools**  
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white)
-![LaTeX](https://img.shields.io/badge/-LaTeX-008080?logo=latex&logoColor=white)
-![Lean](https://img.shields.io/badge/-Lean%20Proof%20Assistant-000000)
-
----
-
-## GitHub Stats
-
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=anshid&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshid&layout=compact&hide_border=true" />
-</p>
-
----
-
-## Certifications
-
-- **TensorFlow Developer Professional Certificate** — DeepLearning.AI, 2026  
-- **Google AI Professional Certificate** — Google, 2026  
-- **Machine Learning in Production** — DeepLearning.AI, 2025  
-- **Mathematics for Machine Learning and Data Science** — DeepLearning.AI, 2025  
-
----
-
-## Selected Publications
-
-- *k-type chaos of Z^d-actions*
-- *k-type entropy of Z^d-actions*
+- *k-type chaos of ℤ<sup>d</sup>-actions*, with S. Gopal
+- *k-type entropy of ℤ<sup>d</sup>-actions*, with S. Gopal
 - *k-type chaos for induced group actions on hyperspaces* (preprint)
-- *Student epistemological beliefs and learning attitudes in STEM education in a work-integrated learning setting*
+- *k-type von Neumann ergodic theorem*, with S. Gopal (preprint)
 
----
+STEM education: a co-authored study of student epistemological beliefs and learning attitudes (ASEE 2025).
 
-> **To teach is to understand. To learn is to question. To think is to connect.**  
-> Mathematics trains the mind to think clearly. AI allows those thoughts to shape the world.
+## Stack
+
+Python · PyTorch · TensorFlow · scikit-learn · SQL · Vertex AI · TypeScript · Node.js
+
+[Certifications](https://anshid.github.io/certifications/)
